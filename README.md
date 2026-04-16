@@ -1,13 +1,3 @@
-src/
- ├── components/
- │    ├── Sobre.jsx
- │    └── Projetos.jsx
- ├── App.jsx
- └── main.jsx
- npx create-vite@latest portfolio-react
-cd portfolio-react
-npm install
-npm run dev
 function Sobre() {
   return (
     <section>
